@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElimuNet Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/dashboard.css" />
+  </head>
+  <body class="dashboard-page">
+    <div id="navbar-placeholder"></div>
+
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <span class="dot"></span>
+          <div>
+            <p class="eyebrow">Student space</p>
+            <strong>Amina N.</strong>
+          </div>
+        </div>
+        <button class="sidebar-toggle" type="button">Menu</button>
+        <nav class="sidebar-nav">
+          <h2>Library</h2>
+          <ul>
+            <li><a href="#" class="active" data-section-link="notes">Lesson Notes</a></li>
+            <li><a href="#" data-section-link="books">Books</a></li>
+            <li><a href="#" data-section-link="papers">Past Papers</a></li>
+            <li><a href="#" data-section-link="schemes">Making Schemes</a></li>
+          </ul>
+          <h2>Media</h2>
+          <ul>
+            <li><a href="#" data-section-link="videos">Videos</a></li>
+            <li><a href="#" data-section-link="quizzes">Quizzes</a></li>
+          </ul>
+          <h2>Account</h2>
+          <ul>
+            <li><a href="#" data-section-link="profile">Profile</a></li>
+            <li data-teacher-only><a href="#" data-section-link="upload">Upload Materials</a></li>
+            <li><a href="login.html" id="logout-link">Logout</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <button class="sidebar-toggle" type="button">Menu</button>
+        <header class="dashboard-hero">
+          <div>
+            <p class="eyebrow">Welcome back</p>
+            <h1>Good afternoon, <span data-user-name>Amina</span></h1>
+            <p class="muted">Dive into fresh resources curated for you today.</p>
+          </div>
+          <div class="streak-card">
+            <p>Learning streak</p>
+            <strong>12 days</strong>
+            <small>+2 vs last week</small>
+          </div>
+        </header>
+
+        <section class="dashboard-panel active" id="notes" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Collections</p>
+              <h2>Lesson Notes</h2>
+            </div>
+            <div class="panel-controls" data-controls="notes">
+              <label class="search-field">
+                <span class="sr-only">Search notes</span>
+                <input type="search" placeholder="Search lesson notes" data-search="notes" />
+              </label>
+              <select data-filter="class" data-target="notes">
+                <option value="all">All classes</option>
+              </select>
+              <select data-filter="subject" data-target="notes">
+                <option value="all">All subjects</option>
+              </select>
+              <select data-filter="topic" data-target="notes">
+                <option value="all">All topics</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-grid" data-list="notes"></div>
+        </section>
+
+        <section class="dashboard-panel" id="books" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Collections</p>
+              <h2>Books & Readers</h2>
+            </div>
+            <div class="panel-controls" data-controls="books">
+              <label class="search-field">
+                <span class="sr-only">Search books</span>
+                <input type="search" placeholder="Search books" data-search="books" />
+              </label>
+              <select data-filter="class" data-target="books">
+                <option value="all">All classes</option>
+              </select>
+              <select data-filter="subject" data-target="books">
+                <option value="all">All subjects</option>
+              </select>
+              <select data-filter="topic" data-target="books">
+                <option value="all">All topics</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-grid" data-list="books"></div>
+        </section>
+
+        <section class="dashboard-panel" id="papers" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Collections</p>
+              <h2>Past Papers</h2>
+            </div>
+            <div class="panel-controls" data-controls="papers">
+              <label class="search-field">
+                <span class="sr-only">Search past papers</span>
+                <input type="search" placeholder="Search papers" data-search="papers" />
+              </label>
+              <select data-filter="class" data-target="papers">
+                <option value="all">All classes</option>
+              </select>
+              <select data-filter="subject" data-target="papers">
+                <option value="all">All subjects</option>
+              </select>
+              <select data-filter="topic" data-target="papers">
+                <option value="all">All topics</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-grid" data-list="papers"></div>
+        </section>
+
+        <section class="dashboard-panel" id="schemes" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Planning</p>
+              <h2>Making Schemes</h2>
+            </div>
+            <div class="panel-controls" data-controls="schemes">
+              <label class="search-field">
+                <span class="sr-only">Search schemes</span>
+                <input type="search" placeholder="Search schemes" data-search="schemes" />
+              </label>
+              <select data-filter="class" data-target="schemes">
+                <option value="all">All classes</option>
+              </select>
+              <select data-filter="subject" data-target="schemes">
+                <option value="all">All subjects</option>
+              </select>
+              <select data-filter="topic" data-target="schemes">
+                <option value="all">All topics</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-grid" data-list="schemes"></div>
+        </section>
+
+        <section class="dashboard-panel" id="videos" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Media</p>
+              <h2>Videos</h2>
+            </div>
+          </div>
+          <div class="card-grid" data-list="videos"></div>
+        </section>
+
+        <section class="dashboard-panel" id="quizzes" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Practice</p>
+              <h2>Quizzes</h2>
+            </div>
+          </div>
+          <div class="card-grid" data-list="quizzes"></div>
+        </section>
+
+        <section class="dashboard-panel" id="profile" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Account</p>
+              <h2>Your profile</h2>
+            </div>
+          </div>
+          <div class="profile-layout">
+            <div class="profile-card photo-card">
+              <div class="profile-photo">
+                <img id="profilePhoto" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='100' fill='%23e2e8f0'/%3E%3Ctext x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Inter' font-size='56' fill='%2394a3b8'%3EEN%3C/text%3E%3C/svg%3E" alt="Profile photo" />
+              </div>
+              <button type="button" class="btn btn-outline" id="triggerUpload">Upload Photo</button>
+              <input type="file" id="photoUpload" accept="image/*" hidden />
+            </div>
+            <form class="profile-card profile-form" id="profile-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="profileName">Full name</label>
+                  <input id="profileName" name="fullName" type="text" value="Amina Nduta" minlength="3" required />
+                  <p class="error-text"></p>
+                </div>
+                <div class="form-group">
+                  <label for="profileEmail">Email</label>
+                  <input id="profileEmail" name="email" type="email" value="amina@elimunet.africa" required />
+                  <p class="error-text"></p>
+                </div>
+                <div class="form-group">
+                  <label for="profileRole">Role</label>
+                  <select id="profileRole" name="role">
+                    <option value="student">Student</option>
+                    <option value="teacher">Teacher</option>
+                  </select>
+                  <p class="error-text"></p>
+                </div>
+                <div class="form-group">
+                  <label for="profileSchool">School / Level</label>
+                  <input id="profileSchool" name="school" type="text" value="Mwangaza High - Form 4" />
+                  <p class="error-text"></p>
+                </div>
+                <div class="form-group">
+                  <label for="profilePhone">Phone (optional)</label>
+                  <input id="profilePhone" name="phone" type="tel" placeholder="+254 700 000 000" />
+                  <p class="error-text"></p>
+                </div>
+                <div class="form-group">
+                  <label for="profileGender">Gender (optional)</label>
+                  <select id="profileGender" name="gender">
+                    <option value="">Prefer not to say</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <p class="error-text"></p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Save changes</button>
+                <p class="form-feedback" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="dashboard-panel" id="upload" data-section-panel>
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Teacher tools</p>
+              <h2>Upload learning materials</h2>
+            </div>
+          </div>
+          <form class="profile-card profile-form" id="upload-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="uploadTitle">Title</label>
+                <input id="uploadTitle" name="title" type="text" required />
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadDescription">Description</label>
+                <input id="uploadDescription" name="description" type="text" />
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadType">Type</label>
+                <select id="uploadType" name="type" required>
+                  <option value="">Select type</option>
+                  <option value="notes">Lesson Notes</option>
+                  <option value="books">Books</option>
+                  <option value="papers">Past Papers</option>
+                  <option value="schemes">Making Schemes</option>
+                  <option value="videos">Videos</option>
+                  <option value="quizzes">Quizzes</option>
+                </select>
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadClass">Class / Level</label>
+                <input id="uploadClass" name="classLevel" type="text" placeholder="Form 2, Grade 7..." />
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadSubject">Subject</label>
+                <input id="uploadSubject" name="subject" type="text" placeholder="Mathematics, Biology..." />
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadTopic">Topic</label>
+                <input id="uploadTopic" name="topic" type="text" placeholder="Algebra, Cells..." />
+                <p class="error-text"></p>
+              </div>
+              <div class="form-group">
+                <label for="uploadAttachment">Attachment</label>
+                <input id="uploadAttachment" name="attachment" type="file" />
+                <p class="error-text"></p>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Upload material</button>
+              <p class="form-feedback" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+        <div id="footer-placeholder"></div>
+      </main>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/dashboard.js" defer></script>
+    <script src="assets/js/validation.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact ElimuNet</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-placeholder"></div>
+
+    <main class="section">
+      <div class="section-title">
+        <p class="eyebrow">Let’s collaborate</p>
+        <h1>Connect with the ElimuNet team</h1>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Visit us</h3>
+          <p>Innovation Hub, Nairobi, Kenya</p>
+          <h3>Write to us</h3>
+          <p>hello@elimunet.africa</p>
+          <h3>Call us</h3>
+          <p>+254 700 000 000</p>
+        </div>
+        <form class="card contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="contactName">Full name</label>
+            <input id="contactName" name="name" type="text" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email address</label>
+            <input id="contactEmail" name="email" type="email" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+      </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/main.js" defer></script>
+    <script>
+      document.getElementById('contact-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        event.target.reset();
+        alert('Thank you for reaching out! We will respond shortly.');
+      });
+    </script>
+  </body>
+</html>

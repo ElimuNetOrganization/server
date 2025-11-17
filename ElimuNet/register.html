@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create an ElimuNet account</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/auth.css" />
+  </head>
+  <body>
+    <div id="navbar-placeholder"></div>
+
+    <section class="auth-wrapper" id="teacher">
+      <div class="auth-card">
+        <h1>Join ElimuNet</h1>
+        <p>Students and teachers team up on a single collaborative workspace.</p>
+        <form id="register-form" novalidate>
+          <div class="form-group">
+            <label for="registerName">Full name</label>
+            <input id="registerName" name="fullName" type="text" placeholder="Jane Doe" required />
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="registerEmail">Email address</label>
+            <input id="registerEmail" name="email" type="email" placeholder="you@example.com" required />
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="registerRole">Role</label>
+            <select id="registerRole" name="role" required>
+              <option value="">Select role</option>
+              <option value="student">Student</option>
+              <option value="teacher">Teacher</option>
+            </select>
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" name="password" type="password" placeholder="Create a password" minlength="6" required />
+            <div class="password-strength" aria-hidden="true">
+              <span></span>
+            </div>
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="registerConfirm">Confirm password</label>
+            <input id="registerConfirm" name="confirmPassword" type="password" placeholder="Repeat your password" minlength="6" required />
+            <p class="error-text"></p>
+          </div>
+          <div class="auth-actions">
+            <button class="btn btn-primary" type="submit">Create account</button>
+            <a href="login.html">Already registered?</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/validation.js" defer></script>
+  </body>
+</html>
